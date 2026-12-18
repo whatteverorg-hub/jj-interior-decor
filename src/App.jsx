@@ -1,0 +1,2 @@
+import Header from "./components/Header"; import Footer from "./components/Footer"; import Hero from "./sections/Hero"; import Intro from "./sections/Intro"; import Services from "./sections/Services"; import Portfolio from "./sections/Portfolio"; import Philosophy from "./sections/Philosophy"; import Reviews from "./sections/Reviews"; import Contact from "./sections/Contact";
+export default function App(){return <><Header/><main><Hero/><Intro/><Services/><Portfolio/><Philosophy/><Reviews/><Contact/></main><Footer/></>}
