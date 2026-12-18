@@ -1,0 +1,2 @@
+import images from "../lib/images"; import Reveal from "../components/Reveal";
+export default function Philosophy(){return <section className="philosophy"><div className="philosophy-image" style={{backgroundImage:`url("${images.detail}")`}}/><div className="philosophy-overlay"/><Reveal className="philosophy-content"><p className="eyebrow light">THE JJ APPROACH</p><h2>Beauty lives<br/>in the <i>details.</i></h2><p>From material selection to the final finishing touches, every design decision contributes to the character of a space.</p></Reveal></section>}

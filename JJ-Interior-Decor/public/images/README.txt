@@ -1,0 +1,1 @@
+Send the real JJ Interior Decor photographs to ChatGPT. They will be cleaned, optimized and placed here using the filenames in src/lib/images.js. Do not add stock images as substitutes.\n
